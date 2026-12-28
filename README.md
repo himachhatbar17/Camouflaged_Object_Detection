@@ -205,7 +205,3 @@ The code is released under the [Apache License 2.0](LICENSE). Datasets keep thei
 
 We thank the creators of LLVIP, FLIR ADAS v2, VT5000, COD10K, CAMO and NC4K, and the authors of [PySODMetrics](https://github.com/lartpang/PySODMetrics).
 
-## Contact
-
-Corresponding author: Omprakash Suthar, [opsuthar@gmail.com](mailto:opsuthar@gmail.com)<br>
-Hima Chhatbar, [himachhatbar13@gmail.com](mailto:himachhatbar13@gmail.com)
