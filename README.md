@@ -193,7 +193,7 @@ The manuscript has not been published yet. Until it is, please cite:
 @unpublished{chhatbar2026camonet,
   title  = {When Cross-Spectral Pretraining Hurts: An Empirical Investigation of
             Negative Transfer in {RGB}-Only Camouflaged Object Detection},
-  author = {Chhatbar, Hima and Suthar, Omprakash},
+  author = {Hima Chhatbar and Omprakash Suthar},
   year   = {2026},
   note   = {Manuscript}
 }
